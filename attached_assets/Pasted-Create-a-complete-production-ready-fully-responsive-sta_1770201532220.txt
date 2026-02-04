@@ -1,0 +1,104 @@
+Create a complete, production-ready, fully responsive static website using ONLY HTML, CSS, and Vanilla JavaScript for a dairy farm business named “Nadim Farm House”.
+
+IMPORTANT:
+- Do NOT use any database
+- Do NOT use Node.js, Express, or any backend
+- Do NOT use React or frameworks
+- The website must be fully static
+- It must be ready to deploy directly on Netlify
+- Provide separate files: index.html, style.css, and script.js
+
+Design Requirements:
+The website must feel realistic, modern, premium, and authentic.
+Theme: rural yet elegant dairy farm.
+Use natural colors:
+- Fresh green
+- Earthy brown
+- White
+- Milk-cream tones
+
+UI Style:
+- Clean modern layout
+- Soft shadows
+- Smooth scroll animations
+- Elegant Google font (like Poppins or Playfair Display)
+- Mobile-first responsive design
+- Smooth hover effects
+- Subtle fade-in animations using CSS/JS
+
+Pages/Sections (Single Page Layout with Navbar Scroll):
+
+1. Hero Section
+- Large farm-style background (green fields, cows, sunrise farm vibe)
+- Tagline: “Pure • Fresh • Farm-to-Home Milk”
+- Subheading text about freshness
+- Two buttons:
+   - Order Fresh Milk (WhatsApp link placeholder)
+   - Visit Our Farm (scroll to farm section)
+- Slight animation on load
+
+2. About Us
+- Story of Nadim Farm House as a family-owned dairy farm
+- Focus on purity, hygiene, sustainability, animal care
+
+3. Our Products
+Create product cards with:
+- Fresh Cow Milk
+- Desi Ghee
+- Curd / Dahi
+- Butter
+- Paneer
+- Organic Dairy Products
+Each card must include:
+- Title
+- Small description
+- “Fresh” or “Pure” badge
+- Hover animation
+
+4. Our Farm
+- Section describing cow care, clean milking process
+- Image placeholders for farm photos
+- Grid layout
+
+5. Why Choose Us
+Show 5 feature boxes:
+- 100% Pure & Fresh
+- No Chemicals
+- Hygienic Process
+- Farm-to-Home Delivery
+- Happy & Healthy Cows
+Use icons (can use free CDN icons like Font Awesome)
+
+6. Testimonials Section
+- 3 customer review cards
+- Clean modern style
+
+7. Contact Section
+- Simple contact form (Name, Phone, Message)
+- No backend submission
+- Show success message using JavaScript
+- WhatsApp floating button
+- Map placeholder section
+
+8. Footer
+- Logo text
+- Quick links
+- Copyright
+- Social icons
+
+Technical Requirements:
+- SEO meta tags
+- Smooth scrolling
+- Mobile responsive navigation (hamburger menu)
+- Sticky navbar
+- Clean organized code
+- Commented sections
+- Optimized layout for performance
+
+Deliver Output As:
+- index.html
+- style.css
+- script.js
+
+The final result should look like a professional dairy brand website suitable for a real business.
+It must look premium, trustworthy, warm, and organic.
