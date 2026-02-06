@@ -4,7 +4,7 @@ export default function WhatsAppFab() {
   return (
     <a
       data-testid="whatsapp-fab"
-      href="https://wa.me/0000000000"
+      href="https://wa.me/9289275622?text=Hello%20Nadim%20Farm%20House!%20I%20have%20a%20question%20about%20your%20products."
       target="_blank"
       rel="noreferrer"
       className="

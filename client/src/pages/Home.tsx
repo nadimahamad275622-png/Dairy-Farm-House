@@ -179,7 +179,7 @@ export default function Home() {
       },
       {
         title: "Local & traceable",
-        description: "Know where your dairy comes from—straight from Nadim Farm House.",
+        description: "Know where your dairy comes from—straight from Nadim Dairy Farm .",
         icon: <MapPin className="h-5 w-5" />,
       },
       {
@@ -245,7 +245,7 @@ export default function Home() {
   return (
     <div className="min-h-screen" id="top" data-testid="page-home">
       <Seo
-        title="Nadim Farm House — Fresh Dairy, Rural Elegance"
+        title="Nadim Dairy Farm  — Fresh Dairy, Rural Elegance"
         description="Premium rural-elegant dairy brand: farm-fresh milk, yogurt, ghee, paneer, and more. Ethically cared animals, small-batch craft, same-day freshness."
       />
 
@@ -282,7 +282,7 @@ export default function Home() {
                 className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
                 data-testid="hero-subtitle"
               >
-                Nadim Farm House brings you premium, farm-fresh dairy crafted with
+                Nadim Dairy Farm  brings you premium, farm-fresh dairy crafted with
                 care—clean ingredients, ethical routines, and a freshness you can
                 taste.
               </p>
@@ -641,28 +641,58 @@ export default function Home() {
             </Reveal>
 
             <Reveal className="lg:col-span-7" data-testid="farm-gallery" delayMs={120}>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <PlaceholderPhoto
-                  label="Sunrise collection"
-                  testId="farm-photo-1"
-                  className="h-48 sm:h-56"
-                />
-                <PlaceholderPhoto
-                  label="Clean handling station"
-                  testId="farm-photo-2"
-                  className="h-48 sm:h-56"
-                />
-                <PlaceholderPhoto
-                  label="Comfort-first barns"
-                  testId="farm-photo-3"
-                  className="h-48 sm:h-56"
-                />
-                <PlaceholderPhoto
-                  label="Small-batch kitchen"
-                  testId="farm-photo-4"
-                  className="h-48 sm:h-56"
-                />
-              </div>
+              <div className="grid gap-6 sm:grid-cols-2">
+
+  {/* Card 1 */}
+  <div className="relative rounded-3xl overflow-hidden shadow-lg group">
+    <img
+      src="/img1.png.png"
+      alt="Sunrise collection"
+      className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+    />
+    <div className="absolute top-4 left-4 bg-white/80 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold shadow">
+      ✨ Sunrise collection
+    </div>
+  </div>
+
+  {/* Card 2 */}
+  <div className="relative rounded-3xl overflow-hidden shadow-lg group">
+    <img
+      src="/img2.png"
+      alt="Clean handling station"
+      className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+    />
+    <div className="absolute top-4 left-4 bg-white/80 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold shadow">
+      ✨ Clean handling station
+    </div>
+  </div>
+
+  {/* Card 3 */}
+  <div className="relative rounded-3xl overflow-hidden shadow-lg group">
+    <img
+      src="/img3.png"
+      alt="Comfort-first barns"
+      className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+    />
+    <div className="absolute top-4 left-4 bg-white/80 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold shadow">
+      ✨ Comfort-first barns
+    </div>
+  </div>
+
+  {/* Card 4 */}
+  <div className="relative rounded-3xl overflow-hidden shadow-lg group">
+    <img
+      src="/img4.png"
+      alt="Small-batch kitchen"
+      className="h-64 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+    />
+    <div className="absolute top-4 left-4 bg-white/80 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold shadow">
+      ✨ Small-batch kitchen
+    </div>
+  </div>
+
+</div>
+
             </Reveal>
           </div>
         </SiteContainer>
@@ -794,21 +824,34 @@ export default function Home() {
                     <div className="text-xs font-semibold text-muted-foreground">
                       Phone
                     </div>
-                    <div className="text-sm font-bold">+00 000 0000000</div>
+                    <div className="text-sm font-bold">+91 9289275622</div>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 rounded-2xl border bg-card/60 px-4 py-3 shadow-[var(--shadow-2xs)]" data-testid="contact-info-location">
-                  <span className="grid h-10 w-10 place-items-center rounded-xl bg-accent/15 ring-1 ring-accent/25 text-accent-foreground">
-                    <MapPin className="h-5 w-5" />
-                  </span>
-                  <div className="leading-tight">
-                    <div className="text-xs font-semibold text-muted-foreground">
-                      Location
-                    </div>
-                    <div className="text-sm font-bold">Nadim Farm House</div>
-                  </div>
-                </div>
+                <a
+  href="https://www.google.com/maps/place/NADIM+FARM+HOUSE/@26.6390952,83.672819,17z/data=!3m1!4b1!4m6!3m5!1s0x3993df00021f214f:0x3f2ec936b9b3a903!8m2!3d26.6390952!4d83.6753939!16s%2Fg%2F11wx9sr6g1?entry=ttu&g_ep=EgoyMDI2MDIwMy4wIKXMDSoASAFQAw%3D%3D"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="block"
+>
+  <div
+    className="flex items-center gap-3 rounded-2xl border bg-card/60 px-4 py-3 shadow-[var(--shadow-2xs)] hover:bg-accent/10 transition"
+    data-testid="contact-info-location"
+  >
+    <span className="grid h-10 w-10 place-items-center rounded-xl bg-accent/15 ring-1 ring-accent/25 text-accent-foreground">
+      <MapPin className="h-5 w-5" />
+    </span>
+    <div className="leading-tight">
+      <div className="text-xs font-semibold text-muted-foreground">
+        Location
+      </div>
+      <div className="text-sm font-bold">
+        Ratanpur Near Kakwal Chauraha Gauri Bazar Deoria
+      </div>
+    </div>
+  </div>
+</a>
+
 
                 <div className="rounded-2xl border bg-gradient-to-br from-muted to-background p-5 shadow-[var(--shadow-sm)] grain" data-testid="contact-note">
                   <div className="flex items-start gap-3">
@@ -945,7 +988,7 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="text-lg font-bold">
-                    Nadim <span className="text-primary">Farm House</span>
+                    Nadim <span className="text-primary">Dairy Farm </span>
                   </div>
                   <div className="text-sm text-muted-foreground">
                     Fresh dairy • Rural elegance
@@ -998,10 +1041,10 @@ export default function Home() {
                       data-testid="footer-link-copy-phone"
                       onClick={async () => {
                         try {
-                          await navigator.clipboard.writeText("+00 000 0000000");
+                          await navigator.clipboard.writeText("+91 9289275622");
                           toast({ title: "Copied", description: "Phone number copied to clipboard." });
                         } catch {
-                          toast({ title: "Copy failed", description: "Please copy manually: +00 000 0000000" });
+                          toast({ title: "Copy failed", description: "Please copy manually: +91 9289275622" });
                         }
                       }}
                       className="text-left rounded-lg font-semibold text-foreground/80 hover:text-foreground hover:underline underline-offset-4 transition-colors"
@@ -1010,7 +1053,7 @@ export default function Home() {
                     </button>
                     <a
                       data-testid="footer-link-whatsapp"
-                      href="https://wa.me/0000000000"
+                      href="https://wa.me/9289275622?text=Hello%20Nadim%20Farm%20House!%20I%20have%20a%20question%20about%20your%20products."
                       target="_blank"
                       rel="noreferrer"
                       className="rounded-lg font-semibold text-foreground/80 hover:text-foreground hover:underline underline-offset-4 transition-colors"
@@ -1024,8 +1067,8 @@ export default function Home() {
                   <div className="text-sm font-bold">Social</div>
                   <div className="mt-3 grid gap-2 text-sm" data-testid="footer-socials">
                     {[
-                      { label: "Instagram", href: "#contact", id: "footer-social-instagram" },
-                      { label: "Facebook", href: "#contact", id: "footer-social-facebook" },
+                      { label: "Instagram", href: "https://www.instagram.com/nadimahamad8009?igsh=MXE4N2kyZnkxNjkzbg==", id: "footer-social-instagram" },
+                      { label: "Facebook", href: "https://www.facebook.com/share/17yCtwV1iK/", id: "footer-social-facebook" },
                       { label: "YouTube", href: "#contact", id: "footer-social-youtube" },
                     ].map((s) => (
                       <AnchorLink
@@ -1046,7 +1089,7 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col gap-3 border-t pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
             <div data-testid="footer-copyright">
-              © {new Date().getFullYear()} Nadim Farm House. All rights reserved.
+              © {new Date().getFullYear()} Nadim Dairy Farm . All rights reserved.
             </div>
             <button
               type="button"

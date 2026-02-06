@@ -12,7 +12,7 @@ export default function BrandMark({ compact = false }: { compact?: boolean }) {
       </div>
       <div className="leading-tight">
         <div className="text-base font-bold tracking-tight">
-          Nadim <span className="text-primary">Farm House</span>
+          Nadim <span className="text-primary"> Dairy Farm </span>
         </div>
         {!compact ? (
           <div className="text-xs text-muted-foreground">

@@ -28,7 +28,7 @@ export default function Seo(props: SeoProps) {
     upsertMeta("property", "og:title", props.ogTitle ?? props.title);
     upsertMeta("property", "og:description", props.ogDescription ?? props.description);
     upsertMeta("property", "og:type", props.ogType ?? "website");
-    upsertMeta("property", "og:site_name", "Nadim Farm House");
+    upsertMeta("property", "og:site_name", "Nadim Dairy Farm");
 
     upsertMeta("name", "theme-color", " #2d6a3f ".trim());
   }, [props.description, props.ogDescription, props.ogTitle, props.ogType, props.title]);
